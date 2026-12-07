@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Счастливая дата — прототип (плоский стиль)</title><link rel="stylesheet" href="style.css"></head>
+<body><div id="wrap">
+<svg id="stage" preserveAspectRatio="xMidYMid slice"></svg>
+<div id="ui"></div><div id="narr"></div>
+<div id="title"></div><div id="skip">дальше ▸</div>
+<div id="fade"></div><div id="sound">🔊</div><div id="choice"></div><div id="end"></div>
+</div>
+<script src="sound.js"></script><script src="icons.js"></script><script src="thoughts.js"></script><script src="world.js"></script><script src="flat.js"></script><script>document.getElementById("sound").onclick=e=>{e.stopPropagation();e.target.textContent=snd.toggle()?"🔊":"🔇"}</script><script src="story.js"></script>
+</body></html>
